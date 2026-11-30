@@ -314,7 +314,38 @@ thead th {
 
 /* ---------- 3) Vyšší kontrast (úroveň AAA, min. 7:1) ---------- */
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --bg-gradient: none;
+    --text: #000000;
+    --muted: #000000;
+    --link: #00007a;
+    --link-hover-bg: #ffff99;
+    --card-bg: #ffffff;
+    --card-blur: none;
+    --border: #000000;
+    --border-width: 0.1875rem;
+    --shadow: none;
+    --header-bg: #000000;
+    --header-text: #ffffff;
+    --header-link: #ffffff;
+  }
+
+  body {
+    background-image: none;
+  }
+
+  a,
+  .site-header nav a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.15em;
+  }
+
+  .card,
+  th,
+  td {
+    border-width: var(--border-width);
+  }
 }
 
 /* ---------- 4) Omezený pohyb ---------- */
