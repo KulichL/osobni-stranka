@@ -10,4 +10,6 @@ rules se přizpůsobovat šířce okna i nastavení systému uživatele.
 | --- | --- |
 | `min-width: 40em / 60em / 80em` | Od mobilu po široký monitor se zvětšuje počet sloupců projektů (1 → 2 → 3) a navigace se z pod sebe přeskupí do řádku, aby stránka byla čitelná na každém displeji bez vodorovného posuvníku. |
 | `prefers-color-scheme: dark` | Proměnné v `:root` se přepnou na tmavé barvy a `color-scheme` přizpůsobí i posuvníky a formulářové prvky, aby tmavý režim neoslňoval a text měl stále kontrast alespoň 4,5 : 1. |
+| `prefers-contrast: more` | Text je černý na bílém (kontrast úrovně AAA), okraje jsou silnější, odkazy výrazně podtržené a zmizí přechod na pozadí, aby obsah dobře přečetli i lidé se slabším zrakem. |
+| `prefers-color-scheme: dark and prefers-contrast: more` | Kombinace: bílý text na čistě černém pozadí, bílé okraje a žlutý fokus, aby i v tmavém režimu byl kontrast na úrovni AAA. |
 
