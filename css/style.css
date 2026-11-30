@@ -384,7 +384,26 @@ thead th {
 
 /* ---------- 5) Omezená průhlednost ---------- */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: #ffffff;
+    --card-blur: none;
+  }
+
+  .card {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .site-header nav a:hover {
+    background-color: #2e5584;
+  }
+}
+
+/* průhlednost omezená zároveň s tmavým režimem: plná tmavá barva */
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root {
+    --card-bg: #20242b;
+  }
 }
 
 /* ---------- 6) Vynucené barvy (vysoký kontrast ve Windows) ---------- */
