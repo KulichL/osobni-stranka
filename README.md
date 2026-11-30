@@ -1,8 +1,22 @@
 # Osobní stránka – Lukáš Kulich
 
-Osobní webová stránka s úvodem, sekcí O mně, projekty, tabulkou dovedností
-a kontaktem. Stránka má splňovat WCAG 2.2 na úrovni AA a pomocí CSS media
-rules se přizpůsobovat šířce okna i nastavení systému uživatele.
+Osobní webová stránka s úvodem, sekcí O mně, třemi projekty, tabulkou dovedností
+a kontaktem. Stránka je přístupná podle WCAG 2.2 na úrovni AA a pomocí CSS media
+rules se přizpůsobuje šířce okna i nastavení systému uživatele.
+
+**Nasazená verze:** https://kulichl.github.io/osobni-stranka/
+
+**Repozitář:** https://github.com/KulichL/osobni-stranka
+
+## Struktura
+
+| Soubor | Obsah |
+| --- | --- |
+| `index.html` | obsah stránky (sémantické HTML) |
+| `css/style.css` | styly včetně všech media rules |
+| `img/` | obrázky |
+| `ACCESSIBILITY.md` | zpráva o přístupnosti a tabulka kritérií WCAG 2.2 |
+| `.github/workflows/pages.yml` | automatické nasazení na GitHub Pages |
 
 ## Media rules
 
@@ -16,3 +30,7 @@ rules se přizpůsobovat šířce okna i nastavení systému uživatele.
 | `forced-colors: active` | Karty, buňky tabulky a odkazy v navigaci dostanou okraje v systémových barvách (`CanvasText`, `LinkText`) a fokus obrys v barvě `Highlight`, protože `box-shadow` a vlastní barvy v tomto režimu mizí. |
 | `prefers-color-scheme: dark and prefers-contrast: more` | Kombinace: bílý text na čistě černém pozadí, bílé okraje a žlutý fokus, aby i v tmavém režimu byl kontrast na úrovni AAA. |
 
+## Jak stránku spustit lokálně
+
+Stačí otevřít `index.html` v prohlížeči. Nastavení z tabulky výše lze vyzkoušet
+v Chrome DevTools: `Ctrl+Shift+P` → *Show Rendering* → *Emulate CSS media feature*.
