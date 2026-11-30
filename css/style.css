@@ -91,6 +91,16 @@ a:hover {
   text-decoration-thickness: 0.15em;
 }
 
+/* Fokus je vidět vždy, když se ovládá klávesnicí */
+:focus-visible {
+  outline: 0.1875rem solid var(--focus);
+  outline-offset: 0.1875rem;
+}
+
+/* main dostane fokus ze skip linku, obrys u něj není potřeba */
+main:focus {
+  outline: none;
+}
 
 /* ---------- Skip link ---------- */
 .skip-link {
@@ -140,6 +150,10 @@ a:hover {
 
 .site-header nav a:hover {
   background-color: rgba(255, 255, 255, 0.15);
+}
+
+.site-header :focus-visible {
+  outline-color: #ffd166;
 }
 
 /* ---------- Obsah a karty ---------- */
