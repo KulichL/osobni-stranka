@@ -370,7 +370,16 @@ thead th {
 
 /* ---------- 4) Omezený pohyb ---------- */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 /* ---------- 5) Omezená průhlednost ---------- */
