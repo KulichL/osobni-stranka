@@ -408,5 +408,33 @@ thead th {
 
 /* ---------- 6) Vynucené barvy (vysoký kontrast ve Windows) ---------- */
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  .skip-link,
+  th,
+  td {
+    border: 0.125rem solid CanvasText;
+  }
+
+  .card {
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  .site-header nav a {
+    border: 0.0625rem solid LinkText;
+  }
+
+  :focus-visible,
+  .site-header :focus-visible {
+    outline: 0.1875rem solid Highlight;
+    outline-offset: 0.1875rem;
+  }
+
+  .site-header {
+    border-bottom: 0.125rem solid CanvasText;
+  }
 }
