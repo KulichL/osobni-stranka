@@ -13,5 +13,6 @@ rules se přizpůsobovat šířce okna i nastavení systému uživatele.
 | `prefers-contrast: more` | Text je černý na bílém (kontrast úrovně AAA), okraje jsou silnější, odkazy výrazně podtržené a zmizí přechod na pozadí, aby obsah dobře přečetli i lidé se slabším zrakem. |
 | `prefers-reduced-motion: reduce` | Vypne se animace objevování karet, přechody při najetí na odkaz i plynulé rolování, protože pohyb může lidem s vestibulárními potížemi způsobit nevolnost. |
 | `prefers-reduced-transparency: reduce` | Poloprůhledné pozadí karet a rozostření (`backdrop-filter`) se nahradí plnou barvou, aby text nebyl na proměnlivém pozadí hůř čitelný. |
+| `forced-colors: active` | Karty, buňky tabulky a odkazy v navigaci dostanou okraje v systémových barvách (`CanvasText`, `LinkText`) a fokus obrys v barvě `Highlight`, protože `box-shadow` a vlastní barvy v tomto režimu mizí. |
 | `prefers-color-scheme: dark and prefers-contrast: more` | Kombinace: bílý text na čistě černém pozadí, bílé okraje a žlutý fokus, aby i v tmavém režimu byl kontrast na úrovni AAA. |
 
