@@ -6,7 +6,7 @@
 
 /* ---------- Proměnné: světlé schéma (výchozí) ---------- */
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
 
   --bg: #eef2f8;
   --bg-gradient: linear-gradient(160deg, #f6f8fc 0%, #e3eaf5 100%);
@@ -296,7 +296,19 @@ thead th {
 /* ---------- 2) Tmavý režim ---------- */
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #121417;
+    --bg-gradient: linear-gradient(160deg, #15181d 0%, #0d0f12 100%);
+    --text: #eeeeee;
+    --muted: #c4c4c4;
+    --link: #8cc4ff;
+    --link-hover-bg: #23364d;
+    --card-bg: rgba(32, 36, 43, 0.8);
+    --border: #8a93a3;
+    --focus: #ffb4ab;
+    --shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.5);
+    --header-bg: #0b1a2c;
+    --header-text: #ffffff;
+    --header-link: #ffffff;
   }
 }
 
