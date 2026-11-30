@@ -9,7 +9,5 @@ rules se přizpůsobovat šířce okna i nastavení systému uživatele.
 | Pravidlo | Co se mění a proč |
 | --- | --- |
 | `min-width: 40em / 60em / 80em` | Od mobilu po široký monitor se zvětšuje počet sloupců projektů (1 → 2 → 3) a navigace se z pod sebe přeskupí do řádku, aby stránka byla čitelná na každém displeji bez vodorovného posuvníku. |
+| `prefers-color-scheme: dark` | Proměnné v `:root` se přepnou na tmavé barvy a `color-scheme` přizpůsobí i posuvníky a formulářové prvky, aby tmavý režim neoslňoval a text měl stále kontrast alespoň 4,5 : 1. |
 
-## Jak stránku spustit lokálně
-
-Stačí otevřít `index.html` v prohlížeči.
