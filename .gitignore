@@ -1,0 +1,8 @@
+# Systémové a editorové soubory
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.log

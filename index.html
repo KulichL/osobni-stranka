@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
+  <meta name="description" content="Osobní stránka Lukáše Kulicha – projekty, dovednosti a kontakt.">
   <title>Lukáš Kulich – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,51 +13,53 @@
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>Lukáš Kulich</h1>
-    <p>Hledam mamy v okoli
-    </p>
-    <nav aria-label="Hlavní navigace">
-      <ul>
-        <li><a href="#o-mne">O mně</a></li>
-        <li><a href="#projekty">Projekty</a></li>
-        <li><a href="#dovednosti">Dovednosti</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-    </nav>
+    <div class="wrap">
+      <h1>Lukáš Kulich</h1>
+      <p class="tagline">Student, 3D modelování, hry a grafika</p>
+      <nav aria-label="Hlavní navigace">
+        <ul>
+          <li><a href="#o-mne">O mně</a></li>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#dovednosti">Dovednosti</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" class="wrap" tabindex="-1">
 
-    <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
+    <section id="o-mne" class="card o-mne" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <img src="img/Moje_Profilovka.jpg" alt="Nejkrasnejsi stvoreni" width="200" height="250"></img>
-      <p>Nejkrasnejsi muz</p>
+      <img src="img/Moje_Profilovka.jpg" alt="Nejkrasnejsi stvoreni" width="200" height="257"></img>
+      <p>Jsem student a ve volném čase se věnuji 3D modelování v Blenderu, programování jednoduchých her v Javě a tvorbě grafiky.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
-      <article class="card">
-        <h3>Judy Hopps v  Blenderu</h3>
-        <img src="img/Hoppskava.jpg" alt="Prvni projekt" height="250" width="200"> </img>
-        <p>3D modelovani v programu Blender.</p>
-      </article>
-       <article class="card">
-        <h3>Star Wars</h3>
-        <img src="img/Arkadovka.png" alt="Prvni projekt" height="200" width="300"> </img>
-        <p>Jednuducha arkadova hra v Java</p>
-      </article>
-       <article class="card">
-        <h3>Motivacni plakat</h3>
-        <img src="img/Highschool.webp" alt="Prvni projekt" height="300" width="200"> </img>
-        <p>Vytvareni plakatu pro moje oblibene Anime</p>
-      </article>
+      <div class="projekty">
+        <article class="card">
+          <h3>Judy Hopps v Blenderu</h3>
+          <img src="img/Hoppskava.jpg" alt="Prvni projekt" width="335" height="597"></img>
+          <p>3D modelování postavy v programu Blender.</p>
+        </article>
+        <article class="card">
+          <h3>Star Wars</h3>
+          <img src="img/Arkadovka.png" alt="Prvni projekt" width="900" height="490"></img>
+          <p>Jednoduchá arkádová hra v Javě.</p>
+        </article>
+        <article class="card">
+          <h3>Motivační plakát</h3>
+          <img src="img/Highschool.webp" alt="Prvni projekt" width="1200" height="1697"></img>
+          <p>Tvorba plakátu k mému oblíbenému anime.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
+    <section id="dovednosti" class="card" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>Moje dovednosti</caption>
+        <caption>Přehled mých jazykových dovedností</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -65,31 +68,30 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Certifikat z anglickeho jazyka  </th>
-            <td>   C2</td>
+            <th scope="row">Certifikát z anglického jazyka</th>
+            <td>C2</td>
           </tr>
         </tbody>
-        
           <tr>
-            <th scope="row">Certifikat ze slovenskeho jazyka  </th>
-            <td>   Rodili mluvci(C2)</td>
+            <th scope="row">Slovenský jazyk</th>
+            <td>Rodilý mluvčí (C2)</td>
           </tr>
-        
       </table>
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
         <p>E-mail: <a href="mailto:lkulich229@gmail.com">lkulich229@gmail.com</a></p>
       </address>
     </section>
 
   </main>
 
-  <footer>
-    <p>© 2026 Lukáš Kulich</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Lukáš Kulich</p>
+    </div>
   </footer>
 </body>
 </html>
