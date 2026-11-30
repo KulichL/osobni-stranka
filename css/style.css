@@ -348,6 +348,25 @@ thead th {
   }
 }
 
+/* ---------- Kombinace: tmavý režim + vyšší kontrast ---------- */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --muted: #ffffff;
+    --link: #a6d4ff;
+    --link-hover-bg: #333300;
+    --card-bg: #000000;
+    --border: #ffffff;
+    --focus: #ffff00;
+    --header-bg: #000000;
+  }
+
+  .site-header {
+    border-bottom: 0.1875rem solid #ffffff;
+  }
+}
+
 /* ---------- 4) Omezený pohyb ---------- */
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
