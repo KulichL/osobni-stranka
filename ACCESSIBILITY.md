@@ -8,7 +8,7 @@ opravného commitu, test media rules a stav všech kritérií WCAG 2.2 úrovně 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 (nesmyslné alt texty ani řádek mimo `tbody` nepoznal) | 100 |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| WAVE (Errors a Contrast Errors) | Počty nezaznamenány, v Alerts upozornění na stejné nevýstižné alt texty u obrázků | 0 Errors, 0 Contrast Errors, 0 Alerts (nasazená stránka, 7. 12. 2026) |
 | Test klávesnicí | Fokus nebyl vidět, nebylo poznat, kde jsem | Obrys fokusu vidět u všech odkazů, skip link funguje, nikde neuvíznu |
 
 ## Nalezené problémy a jejich opravy
